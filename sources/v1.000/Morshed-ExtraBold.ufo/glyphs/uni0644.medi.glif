@@ -12,13 +12,13 @@
       <point x="183" y="419" type="line"/>
       <point x="189" y="208" type="line"/>
       <point x="216" y="147" type="line"/>
-      <point x="253" y="147" type="line"/>
-      <point x="253" y="0" type="line"/>
+      <point x="261" y="147" type="line"/>
+      <point x="261" y="0" type="line"/>
       <point x="210" y="0" type="line"/>
       <point x="127" y="59" type="line"/>
       <point x="65" y="0" type="line"/>
-      <point x="-2" y="0" type="line"/>
-      <point x="-2" y="147" type="line"/>
+      <point x="-10" y="0" type="line"/>
+      <point x="-10" y="147" type="line"/>
     </contour>
   </outline>
 </glyph>

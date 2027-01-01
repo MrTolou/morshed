@@ -24,3 +24,29 @@ draw();
 
 const size=document.getElementById('size'),tester=document.getElementById('text');
 size.addEventListener('input',()=>tester.style.setProperty('--size',size.value+'px'));
+
+// ابزارهای ویرایشگر
+const leading=document.getElementById('leading'),sample=document.getElementById('sample'),copy=document.getElementById('copy');
+leading.addEventListener('input',()=>tester.style.lineHeight=leading.value);
+const press=(b,on)=>b.setAttribute('aria-pressed',on);
+const put=(s,a=tester.selectionStart,b=tester.selectionEnd)=>{tester.setRangeText(s,a,b,'end');tester.focus()};
+document.querySelectorAll('[data-ins]').forEach(b=>b.onclick=()=>put(b.dataset.ins));
+document.querySelector('[data-wrap]').onclick=()=>put('«'+tester.value.slice(tester.selectionStart,tester.selectionEnd)+'»');
+document.querySelectorAll('[data-digits]').forEach(b=>b.onclick=()=>{
+  tester.value=tester.value.replace(/[0-9۰-۹٠-٩]/g,c=>{
+    const n=c<='9'?+c:c.charCodeAt(0)&15;
+    return b.dataset.digits==='fa'?'۰۱۲۳۴۵۶۷۸۹'[n]:String(n);
+  });
+});
+const aligns=document.querySelectorAll('[data-align]');
+aligns.forEach(b=>b.onclick=()=>{tester.style.textAlign=b.dataset.align;aligns.forEach(x=>press(x,x===b))});
+document.getElementById('invert').onclick=e=>press(e.currentTarget,tester.classList.toggle('dark'));
+const samples=['هر نقطه آغاز یک حرف است','آینده اینجاست!','بنی‌آدم اعضای یکدیگرند','۰۱۲۳۴۵۶۷۸۹ ؟ ! ، ؛ «»','ا ب پ ت ث ج چ ح خ د ذ ر ز ژ س ش ص ض ط ظ ع غ ف ق ک گ ل م ن و ه ی'];
+let next=0;
+sample.onclick=()=>{next=(next+1)%samples.length;tester.value=samples[next]};
+copy.onclick=async()=>{
+  try{await navigator.clipboard.writeText(tester.value);copy.textContent='کپی شد'}
+  catch{tester.select();copy.textContent='متن را دستی کپی کنید'}
+  setTimeout(()=>copy.textContent='کپی متن',1500);
+};
+document.getElementById('clear').onclick=()=>{tester.value='';tester.focus()};

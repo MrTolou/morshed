@@ -32,6 +32,11 @@ footer{position:relative;background:var(--fg);color:var(--bg);min-height:420px;d
 footer canvas{position:absolute;inset:0;width:100%;height:100%}
 footer p{position:relative;font-size:clamp(1.5rem,4.5vw,3.5rem);line-height:2;text-align:center;text-shadow:0 0 12px var(--fg),0 0 24px var(--fg);pointer-events:none}
 .tester p{margin:24px 0 0}
+.tester .lh{display:flex;justify-content:center;align-items:center;gap:12px;margin-top:8px}
+.tools{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:16px}
+.tools button{min-height:40px;min-width:44px;padding:4px 12px;background:none;border:1px solid var(--fg)}
+.tools button:hover,.tools button[aria-pressed="true"]{background:var(--fg);color:var(--bg)}
+.tester textarea.dark{background:var(--fg);color:var(--bg)}
 svg.logo{width:104px;margin:0;fill:var(--fg);fill-rule:evenodd}
 footer{display:flex;flex-direction:column;padding-bottom:24px}
 footer>p{margin-block:auto;padding-block:48px}
@@ -61,3 +66,21 @@ footer>p{font-size:5rem;line-height:1.8}
 .pt{transition:fill .15s ease}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 @media(prefers-reduced-motion:reduce){.btn,.foot a,.pt{transition:none}.btn:hover,.foot a:hover{transform:none}}
+
+/* فوتر: در دسکتاپ یک سطر، در گوشی دو سطر */
+footer>p.verse{font-size:min(5rem,7vw);white-space:nowrap}
+
+/* گوشی */
+@media(max-width:640px){
+  header{padding:14px 16px;gap:10px}
+  svg.logo{width:80px}
+  .actions{gap:10px}
+  .actions .btn{padding:8px 12px;white-space:nowrap}
+  footer>p.verse{font-size:min(3.4rem,11.5vw);line-height:1.9}
+  .verse span{display:block}
+  .foot{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:20px 12px;text-align:center}
+  .foot div{display:contents}
+  .foot>a{grid-column:1/-1;order:1}
+  .tester{margin-inline:16px}
+  .tester textarea{font-size:min(var(--size,4rem),18vw)}
+}

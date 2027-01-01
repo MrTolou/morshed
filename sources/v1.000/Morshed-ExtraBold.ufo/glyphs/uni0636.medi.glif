@@ -15,8 +15,8 @@
       <point x="691" y="294" type="line"/>
       <point x="691" y="166" type="line"/>
       <point x="717" y="147" type="line"/>
-      <point x="750" y="147" type="line"/>
-      <point x="750" y="0" type="line"/>
+      <point x="759" y="147" type="line"/>
+      <point x="759" y="0" type="line"/>
       <point x="710" y="0" type="line"/>
       <point x="616" y="55" type="line"/>
       <point x="577" y="19" type="line"/>
@@ -24,8 +24,8 @@
       <point x="232" y="0" type="line"/>
       <point x="125" y="66" type="line"/>
       <point x="37" y="0" type="line"/>
-      <point x="-2" y="0" type="line"/>
-      <point x="-2" y="147" type="line"/>
+      <point x="-10" y="0" type="line"/>
+      <point x="-10" y="147" type="line"/>
     </contour>
     <contour>
       <point x="537" y="147" type="line"/>

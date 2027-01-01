@@ -11,7 +11,6 @@
 <meta property="og:title" content="فونت مرشد">
 <meta property="og:description" content="مرشد، فونت فارسی متن‌باز و ExtraBold با الهام از ذوزنقه و شش‌ضلعی، مناسب تیتر و پوستر. آنلاین امتحان کنید و رایگان دریافت کنید.">
 <meta property="og:url" content="https://mrtolou.github.io/morshed/">
-<meta name="google-site-verification" content="iEEEhCbfg3b8X5DiK46dYZQD8igjxDFsPmzQ0iVa7tQ" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grenze:wght@800&display=swap">
@@ -52,12 +51,31 @@
 <section class="tester" id="download">
   <h2>امتحان کنید</h2>
   <input id="size" type="range" min="24" max="160" value="64" aria-label="اندازه‌ی قلم">
+  <label class="lh">فاصله‌ی سطرها <input id="leading" type="range" min="1" max="2.6" step="0.1" value="1.8"></label>
+  <div class="tools" role="group" aria-label="ابزارهای ویرایشگر">
+    <button type="button" data-ins="‌">نیم‌فاصله</button>
+    <button type="button" data-ins="ـ">کشیده</button>
+    <button type="button" data-ins="َ" aria-label="فتحه">ـَ</button>
+    <button type="button" data-ins="ِ" aria-label="کسره">ـِ</button>
+    <button type="button" data-ins="ُ" aria-label="ضمه">ـُ</button>
+    <button type="button" data-ins="ّ" aria-label="تشدید">ـّ</button>
+    <button type="button" data-wrap>«گیومه»</button>
+    <button type="button" data-digits="fa">۱۲۳</button>
+    <button type="button" data-digits="en" lang="en">123</button>
+    <button type="button" data-align="right">راست‌چین</button>
+    <button type="button" data-align="center" aria-pressed="true">وسط‌چین</button>
+    <button type="button" data-align="left">چپ‌چین</button>
+    <button type="button" id="invert" aria-pressed="false">زمینه‌ی تیره</button>
+    <button type="button" id="sample">متن نمونه</button>
+    <button type="button" id="copy">کپی متن</button>
+    <button type="button" id="clear">پاک کردن</button>
+  </div>
   <textarea id="text" aria-label="متن آزمایشی">هر نقطه آغاز یک حرف است</textarea>
   <p><a class="btn cta" href="https://github.com/MrTolou/morshed/tree/master/releases" target="_blank" rel="noopener">دریافت فونت</a></p>
 </section>
 <footer>
   <canvas id="net" aria-hidden="true"></canvas>
-  <p>مائیم‌ڪه‌بےهیچ‌سر‌انجام‌خوشیم ...</p>
+  <p class="verse"><span>مائیم‌ڪه‌بےهیچ‌</span><span>سر‌انجام‌خوشیم ...</span></p>
   <nav class="foot" aria-label="پیوندهای پروژه">
     <div>
       <a href="https://github.com/MrTolou/morshed" target="_blank" rel="noopener">گیت‌هاب</a>
