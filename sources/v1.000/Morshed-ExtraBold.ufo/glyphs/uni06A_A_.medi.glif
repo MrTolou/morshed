@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni06AA.medi" format="2">
+  <advance width="849"/>
+  <outline>
+    <contour>
+      <point x="609" y="351" type="line"/>
+      <point x="705" y="306" type="line"/>
+      <point x="761" y="214" type="line"/>
+      <point x="753" y="148" type="line"/>
+      <point x="823" y="147" type="line"/>
+      <point x="851" y="147" type="line"/>
+      <point x="851" y="0" type="line"/>
+      <point x="823" y="0" type="line"/>
+      <point x="711" y="44" type="line"/>
+      <point x="600" y="0" type="line"/>
+      <point x="-2" y="0" type="line"/>
+      <point x="-2" y="147" type="line"/>
+      <point x="603" y="147" type="line"/>
+      <point x="637" y="168" type="line"/>
+      <point x="596" y="223" type="line"/>
+      <point x="100" y="223" type="line"/>
+      <point x="30" y="284" type="line"/>
+      <point x="30" y="379" type="line"/>
+      <point x="91" y="468" type="line"/>
+      <point x="323" y="596" type="line"/>
+      <point x="388" y="578" type="line"/>
+      <point x="388" y="479" type="line"/>
+      <point x="147" y="364" type="line"/>
+      <point x="148" y="351" type="line"/>
+    </contour>
+  </outline>
+</glyph>

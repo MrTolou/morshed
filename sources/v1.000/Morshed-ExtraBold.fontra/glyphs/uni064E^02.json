@@ -1,0 +1,50 @@
+{
+"name": "uni064E",
+"sources": [
+{
+"name": "",
+"layerName": "default",
+"locationBase": "default"
+}
+],
+"layers": {
+"default": {
+"glyph": {
+"path": {
+"contours": [
+{
+"points": [
+{
+"x": 126,
+"y": 602
+},
+{
+"x": 116,
+"y": 561
+},
+{
+"x": -108,
+"y": 480
+},
+{
+"x": -126,
+"y": 515
+},
+{
+"x": -111,
+"y": 553
+},
+{
+"x": 110,
+"y": 632
+}
+],
+"isClosed": true
+}
+]
+},
+"xAdvance": 0
+}
+}
+}
+}

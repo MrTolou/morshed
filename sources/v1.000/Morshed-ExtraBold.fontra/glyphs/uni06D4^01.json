@@ -1,0 +1,42 @@
+{
+"name": "uni06D4",
+"sources": [
+{
+"name": "",
+"layerName": "default",
+"locationBase": "default"
+}
+],
+"layers": {
+"default": {
+"glyph": {
+"path": {
+"contours": [
+{
+"points": [
+{
+"x": 40,
+"y": 0
+},
+{
+"x": 40,
+"y": 109
+},
+{
+"x": 238,
+"y": 109
+},
+{
+"x": 238,
+"y": 0
+}
+],
+"isClosed": true
+}
+]
+},
+"xAdvance": 278
+}
+}
+}
+}

@@ -1,0 +1,62 @@
+{
+"name": "uni003C",
+"sources": [
+{
+"name": "",
+"layerName": "default",
+"locationBase": "default"
+}
+],
+"layers": {
+"default": {
+"glyph": {
+"path": {
+"contours": [
+{
+"points": [
+{
+"x": 372,
+"y": 44
+},
+{
+"x": 40,
+"y": 240
+},
+{
+"x": 40,
+"y": 358
+},
+{
+"x": 376,
+"y": 552
+},
+{
+"x": 425,
+"y": 524
+},
+{
+"x": 425,
+"y": 412
+},
+{
+"x": 199,
+"y": 298
+},
+{
+"x": 425,
+"y": 182
+},
+{
+"x": 425,
+"y": 70
+}
+],
+"isClosed": true
+}
+]
+},
+"xAdvance": 465
+}
+}
+}
+}

@@ -1,0 +1,58 @@
+{
+"name": "uni0670",
+"sources": [
+{
+"name": "",
+"layerName": "default",
+"locationBase": "default"
+}
+],
+"layers": {
+"default": {
+"glyph": {
+"path": {
+"contours": [
+{
+"points": [
+{
+"x": 36,
+"y": 432
+},
+{
+"x": -21,
+"y": 432
+},
+{
+"x": -21,
+"y": 560
+},
+{
+"x": -43,
+"y": 627
+},
+{
+"x": -11,
+"y": 648
+},
+{
+"x": 26,
+"y": 648
+},
+{
+"x": 42,
+"y": 575
+},
+{
+"x": 43,
+"y": 466
+}
+],
+"isClosed": true
+}
+]
+},
+"xAdvance": 0
+}
+}
+}
+}

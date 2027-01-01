@@ -1,0 +1,58 @@
+{
+"name": "uni0656",
+"sources": [
+{
+"name": "",
+"layerName": "default",
+"locationBase": "default"
+}
+],
+"layers": {
+"default": {
+"glyph": {
+"path": {
+"contours": [
+{
+"points": [
+{
+"x": 36,
+"y": -280
+},
+{
+"x": -21,
+"y": -280
+},
+{
+"x": -21,
+"y": -171
+},
+{
+"x": -43,
+"y": -114
+},
+{
+"x": -11,
+"y": -96
+},
+{
+"x": 26,
+"y": -96
+},
+{
+"x": 42,
+"y": -158
+},
+{
+"x": 43,
+"y": -251
+}
+],
+"isClosed": true
+}
+]
+},
+"xAdvance": 0
+}
+}
+}
+}

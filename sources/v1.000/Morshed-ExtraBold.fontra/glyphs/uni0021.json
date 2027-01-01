@@ -1,0 +1,67 @@
+{
+"name": "uni0021",
+"sources": [
+{
+"name": "",
+"layerName": "default",
+"locationBase": "default"
+}
+],
+"layers": {
+"default": {
+"glyph": {
+"path": {
+"contours": [
+{
+"points": [
+{
+"x": 180,
+"y": 21
+},
+{
+"x": 52,
+"y": 22
+},
+{
+"x": 53,
+"y": 150
+},
+{
+"x": 183,
+"y": 147
+}
+],
+"isClosed": true
+},
+{
+"points": [
+{
+"x": 40,
+"y": 629
+},
+{
+"x": 114,
+"y": 663
+},
+{
+"x": 186,
+"y": 659
+},
+{
+"x": 162,
+"y": 222
+},
+{
+"x": 65,
+"y": 225
+}
+],
+"isClosed": true
+}
+]
+},
+"xAdvance": 226
+}
+}
+}
+}

@@ -50,3 +50,14 @@ footer>p{font-size:5rem;line-height:1.8}
 .text h2{font-size:2rem;margin-bottom:16px}
 @media(max-width:760px){.about{grid-template-columns:1fr}.poster{min-height:300px}footer>p{font-size:2.6rem}}
 .about{margin-top:clamp(24px,5vw,64px)}
+
+/* حرکت‌های کوتاه برای hover و اسکرول */
+.btn{transition:background-color .15s ease,color .15s ease,transform .15s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(0)}
+.btn::before,.btn::after{transition:background-color .15s ease}
+.foot a{display:inline-block;text-decoration:underline;text-decoration-color:transparent;text-underline-offset:8px;transition:text-decoration-color .15s ease,transform .15s ease}
+.foot a:hover{text-decoration-color:currentColor;transform:translateY(-2px)}
+.pt{transition:fill .15s ease}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media(prefers-reduced-motion:reduce){.btn,.foot a,.pt{transition:none}.btn:hover,.foot a:hover{transform:none}}

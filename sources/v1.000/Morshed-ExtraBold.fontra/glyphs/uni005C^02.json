@@ -1,0 +1,42 @@
+{
+"name": "uni005C",
+"sources": [
+{
+"name": "",
+"layerName": "default",
+"locationBase": "default"
+}
+],
+"layers": {
+"default": {
+"glyph": {
+"path": {
+"contours": [
+{
+"points": [
+{
+"x": 544,
+"y": -106
+},
+{
+"x": 397,
+"y": -105
+},
+{
+"x": 40,
+"y": 647
+},
+{
+"x": 187,
+"y": 644
+}
+],
+"isClosed": true
+}
+]
+},
+"xAdvance": 584
+}
+}
+}
+}

@@ -1,0 +1,42 @@
+{
+"name": "uni002D",
+"sources": [
+{
+"name": "",
+"layerName": "default",
+"locationBase": "default"
+}
+],
+"layers": {
+"default": {
+"glyph": {
+"path": {
+"contours": [
+{
+"points": [
+{
+"x": 388,
+"y": 222
+},
+{
+"x": 40,
+"y": 222
+},
+{
+"x": 40,
+"y": 367
+},
+{
+"x": 388,
+"y": 367
+}
+],
+"isClosed": true
+}
+]
+},
+"xAdvance": 428
+}
+}
+}
+}

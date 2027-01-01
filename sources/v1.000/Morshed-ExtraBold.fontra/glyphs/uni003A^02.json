@@ -1,0 +1,63 @@
+{
+"name": "uni003A",
+"sources": [
+{
+"name": "",
+"layerName": "default",
+"locationBase": "default"
+}
+],
+"layers": {
+"default": {
+"glyph": {
+"path": {
+"contours": [
+{
+"points": [
+{
+"x": 165,
+"y": 16
+},
+{
+"x": 40,
+"y": 20
+},
+{
+"x": 43,
+"y": 142
+},
+{
+"x": 168,
+"y": 141
+}
+],
+"isClosed": true
+},
+{
+"points": [
+{
+"x": 40,
+"y": 288
+},
+{
+"x": 43,
+"y": 410
+},
+{
+"x": 167,
+"y": 410
+},
+{
+"x": 167,
+"y": 284
+}
+],
+"isClosed": true
+}
+]
+},
+"xAdvance": 208
+}
+}
+}
+}

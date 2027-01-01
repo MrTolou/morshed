@@ -1,0 +1,84 @@
+{
+"name": "uni2026",
+"sources": [
+{
+"name": "",
+"layerName": "default",
+"locationBase": "default"
+}
+],
+"layers": {
+"default": {
+"glyph": {
+"path": {
+"contours": [
+{
+"points": [
+{
+"x": 755,
+"y": 0
+},
+{
+"x": 590,
+"y": 0
+},
+{
+"x": 590,
+"y": 166
+},
+{
+"x": 755,
+"y": 166
+}
+],
+"isClosed": true
+},
+{
+"points": [
+{
+"x": 316,
+"y": 0
+},
+{
+"x": 316,
+"y": 166
+},
+{
+"x": 481,
+"y": 166
+},
+{
+"x": 481,
+"y": 0
+}
+],
+"isClosed": true
+},
+{
+"points": [
+{
+"x": 40,
+"y": 0
+},
+{
+"x": 40,
+"y": 167
+},
+{
+"x": 206,
+"y": 167
+},
+{
+"x": 206,
+"y": 0
+}
+],
+"isClosed": true
+}
+]
+},
+"xAdvance": 795
+}
+}
+}
+}

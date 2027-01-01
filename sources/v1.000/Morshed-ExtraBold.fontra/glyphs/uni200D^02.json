@@ -1,0 +1,17 @@
+{
+"name": "uni200D",
+"sources": [
+{
+"name": "",
+"layerName": "default",
+"locationBase": "default"
+}
+],
+"layers": {
+"default": {
+"glyph": {
+"xAdvance": 0
+}
+}
+}
+}

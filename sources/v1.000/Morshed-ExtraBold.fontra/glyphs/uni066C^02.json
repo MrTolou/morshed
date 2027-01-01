@@ -1,0 +1,58 @@
+{
+"name": "uni066C",
+"sources": [
+{
+"name": "",
+"layerName": "default",
+"locationBase": "default"
+}
+],
+"layers": {
+"default": {
+"glyph": {
+"path": {
+"contours": [
+{
+"points": [
+{
+"x": 40,
+"y": 351
+},
+{
+"x": 40,
+"y": 456
+},
+{
+"x": 152,
+"y": 637
+},
+{
+"x": 225,
+"y": 595
+},
+{
+"x": 177,
+"y": 459
+},
+{
+"x": 240,
+"y": 395
+},
+{
+"x": 189,
+"y": 292
+},
+{
+"x": 100,
+"y": 292
+}
+],
+"isClosed": true
+}
+]
+},
+"xAdvance": 280
+}
+}
+}
+}

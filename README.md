@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://mrtolou.github.io/morshed/">وب‌سایت / Website</a> ·
-  <a href="https://github.com/mrtolou/morshed/releases">دانلود / Download</a> ·
+  <a href="https://github.com/MrTolou/morshed/tree/master/releases">دانلود / Download</a> ·
   <a href="OFL.txt">OFL 1.1</a>
 </p>
 
@@ -22,7 +22,7 @@
 
 ### دانلود و نصب
 
-از صفحه‌ی [Releases](https://github.com/mrtolou/morshed/releases) نسخه‌ی دلخواه را دانلود کنید، فایل zip را باز کنید و فایل `ttf` را نصب کنید.
+از پوشه‌ی [releases](https://github.com/MrTolou/morshed/tree/master/releases) نسخه‌ی دلخواه را دانلود کنید، فایل zip را باز کنید و فایل `ttf` را نصب کنید.
 
 ### استفاده در وب
 
@@ -41,7 +41,7 @@
 
 ### مشارکت
 
-اگر اشکالی دیدید یا پیشنهادی دارید، در [Issues](https://github.com/mrtolou/morshed/issues) بنویسید. از Pull Request هم استقبال می‌شود.
+اگر اشکالی دیدید یا پیشنهادی دارید، در [Issues](https://github.com/MrTolou/morshed/issues) بنویسید. از Pull Request هم استقبال می‌شود.
 
 ### مجوز
 
@@ -56,5 +56,5 @@
 - Weight: ExtraBold
 - Script: Persian and Arabic letters and numerals (no Latin letters)
 - Latin companion: [Grenze ExtraBold](https://fonts.google.com/specimen/Grenze)
-- Download: [Releases](https://github.com/mrtolou/morshed/releases)
+- Download: [releases](https://github.com/MrTolou/morshed/tree/master/releases)
 - License: [SIL Open Font License 1.1](OFL.txt)

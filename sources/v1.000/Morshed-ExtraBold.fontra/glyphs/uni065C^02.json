@@ -1,0 +1,42 @@
+{
+"name": "uni065C",
+"sources": [
+{
+"name": "",
+"layerName": "default",
+"locationBase": "default"
+}
+],
+"layers": {
+"default": {
+"glyph": {
+"path": {
+"contours": [
+{
+"points": [
+{
+"x": -68,
+"y": -205
+},
+{
+"x": -68,
+"y": -96
+},
+{
+"x": 68,
+"y": -96
+},
+{
+"x": 68,
+"y": -205
+}
+],
+"isClosed": true
+}
+]
+},
+"xAdvance": 0
+}
+}
+}
+}

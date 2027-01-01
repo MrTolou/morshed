@@ -1,0 +1,50 @@
+{
+"name": "uni007C",
+"sources": [
+{
+"name": "",
+"layerName": "default",
+"locationBase": "default"
+}
+],
+"layers": {
+"default": {
+"glyph": {
+"path": {
+"contours": [
+{
+"points": [
+{
+"x": 44,
+"y": -121
+},
+{
+"x": 40,
+"y": 655
+},
+{
+"x": 113,
+"y": 690
+},
+{
+"x": 184,
+"y": 658
+},
+{
+"x": 184,
+"y": -121
+},
+{
+"x": 115,
+"y": -152
+}
+],
+"isClosed": true
+}
+]
+},
+"xAdvance": 224
+}
+}
+}
+}

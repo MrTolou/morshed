@@ -1,0 +1,42 @@
+{
+"name": "uni066B",
+"sources": [
+{
+"name": "",
+"layerName": "default",
+"locationBase": "default"
+}
+],
+"layers": {
+"default": {
+"glyph": {
+"path": {
+"contours": [
+{
+"points": [
+{
+"x": 40,
+"y": -99
+},
+{
+"x": 100,
+"y": 203
+},
+{
+"x": 263,
+"y": 203
+},
+{
+"x": 142,
+"y": -99
+}
+],
+"isClosed": true
+}
+]
+},
+"xAdvance": 303
+}
+}
+}
+}

@@ -1,0 +1,50 @@
+{
+"name": "uni005F",
+"sources": [
+{
+"name": "",
+"layerName": "default",
+"locationBase": "default"
+}
+],
+"layers": {
+"default": {
+"glyph": {
+"path": {
+"contours": [
+{
+"points": [
+{
+"x": 68,
+"y": -168
+},
+{
+"x": 40,
+"y": -105
+},
+{
+"x": 67,
+"y": -43
+},
+{
+"x": 534,
+"y": -43
+},
+{
+"x": 565,
+"y": -105
+},
+{
+"x": 534,
+"y": -168
+}
+],
+"isClosed": true
+}
+]
+},
+"xAdvance": 605
+}
+}
+}
+}

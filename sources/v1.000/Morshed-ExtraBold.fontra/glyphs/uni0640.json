@@ -1,0 +1,42 @@
+{
+"name": "uni0640",
+"sources": [
+{
+"name": "",
+"layerName": "default",
+"locationBase": "default"
+}
+],
+"layers": {
+"default": {
+"glyph": {
+"path": {
+"contours": [
+{
+"points": [
+{
+"x": 478,
+"y": 0
+},
+{
+"x": -2,
+"y": 0
+},
+{
+"x": -2,
+"y": 147
+},
+{
+"x": 478,
+"y": 147
+}
+],
+"isClosed": true
+}
+]
+},
+"xAdvance": 476
+}
+}
+}
+}

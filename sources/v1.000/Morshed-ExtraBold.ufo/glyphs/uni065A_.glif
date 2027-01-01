@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni065A" format="2">
+  <unicode hex="065A"/>
+  <outline>
+    <contour>
+      <point x="-90" y="630" type="line"/>
+      <point x="-35" y="630" type="line"/>
+      <point x="0" y="545" type="line"/>
+      <point x="35" y="630" type="line"/>
+      <point x="90" y="630" type="line"/>
+      <point x="30" y="480" type="line"/>
+      <point x="-30" y="480" type="line"/>
+    </contour>
+  </outline>
+</glyph>

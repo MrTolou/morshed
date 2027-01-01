@@ -1,0 +1,392 @@
+﻿file,glyph,unicode,character,form,category
+001_U0627_alef_isolated_ا.svg,uni0627,U+0627,ا,isolated,الف و همزه
+002_U0627_alef_final_ا.svg,uni0627.fina,U+0627,ا,final,الف و همزه
+003_U0622_alef-with-madda-above_isolated_آ.svg,uni0622,U+0622,آ,isolated,الف و همزه
+004_U0622_alef-with-madda-above_final_آ.svg,uni0622.fina,U+0622,آ,final,الف و همزه
+005_U0623_alef-with-hamza-above_isolated_أ.svg,uni0623,U+0623,أ,isolated,الف و همزه
+006_U0623_alef-with-hamza-above_final_أ.svg,uni0623.fina,U+0623,أ,final,الف و همزه
+007_U0625_alef-with-hamza-below_isolated_إ.svg,uni0625,U+0625,إ,isolated,الف و همزه
+008_U0625_alef-with-hamza-below_final_إ.svg,uni0625.fina,U+0625,إ,final,الف و همزه
+009_U0671_alef-wasla_isolated_ٱ.svg,uni0671,U+0671,ٱ,isolated,الف و همزه
+010_U0671_alef-wasla_final_ٱ.svg,uni0671.fina,U+0671,ٱ,final,الف و همزه
+011_U0621_hamza_isolated_ء.svg,uni0621,U+0621,ء,isolated,الف و همزه
+012_U0628_beh_isolated_ب.svg,uni0628,U+0628,ب,isolated,خانواده ب
+013_U0628_beh_initial_ب.svg,uni0628.init,U+0628,ب,initial,خانواده ب
+014_U0628_beh_medial_ب.svg,uni0628.medi,U+0628,ب,medial,خانواده ب
+015_U0628_beh_final_ب.svg,uni0628.fina,U+0628,ب,final,خانواده ب
+016_U067B_beeh_isolated_ٻ.svg,uni067B,U+067B,ٻ,isolated,خانواده ب
+017_U067B_beeh_initial_ٻ.svg,uni067B.init,U+067B,ٻ,initial,خانواده ب
+018_U067B_beeh_medial_ٻ.svg,uni067B.medi,U+067B,ٻ,medial,خانواده ب
+019_U067B_beeh_final_ٻ.svg,uni067B.fina,U+067B,ٻ,final,خانواده ب
+020_U0680_beheh_isolated_ڀ.svg,uni0680,U+0680,ڀ,isolated,خانواده ب
+021_U0680_beheh_initial_ڀ.svg,uni0680.init,U+0680,ڀ,initial,خانواده ب
+022_U0680_beheh_medial_ڀ.svg,uni0680.medi,U+0680,ڀ,medial,خانواده ب
+023_U0680_beheh_final_ڀ.svg,uni0680.fina,U+0680,ڀ,final,خانواده ب
+024_U067E_pe_isolated_پ.svg,uni067E,U+067E,پ,isolated,خانواده ب
+025_U067E_pe_initial_پ.svg,uni067E.init,U+067E,پ,initial,خانواده ب
+026_U067E_pe_medial_پ.svg,uni067E.medi,U+067E,پ,medial,خانواده ب
+027_U067E_pe_final_پ.svg,uni067E.fina,U+067E,پ,final,خانواده ب
+028_U062A_teh_isolated_ت.svg,uni062A,U+062A,ت,isolated,خانواده ب
+029_U062A_teh_initial_ت.svg,uni062A.init,U+062A,ت,initial,خانواده ب
+030_U062A_teh_medial_ت.svg,uni062A.medi,U+062A,ت,medial,خانواده ب
+031_U062A_teh_final_ت.svg,uni062A.fina,U+062A,ت,final,خانواده ب
+032_U067A_tteheh_isolated_ٺ.svg,uni067A,U+067A,ٺ,isolated,خانواده ب
+033_U067A_tteheh_initial_ٺ.svg,uni067A.init,U+067A,ٺ,initial,خانواده ب
+034_U067A_tteheh_medial_ٺ.svg,uni067A.medi,U+067A,ٺ,medial,خانواده ب
+035_U067A_tteheh_final_ٺ.svg,uni067A.fina,U+067A,ٺ,final,خانواده ب
+036_U067D_teh-with-three-dots-above-downwards_isolated_ٽ.svg,uni067D,U+067D,ٽ,isolated,خانواده ب
+037_U067D_teh-with-three-dots-above-downwards_initial_ٽ.svg,uni067D.init,U+067D,ٽ,initial,خانواده ب
+038_U067D_teh-with-three-dots-above-downwards_medial_ٽ.svg,uni067D.medi,U+067D,ٽ,medial,خانواده ب
+039_U067D_teh-with-three-dots-above-downwards_final_ٽ.svg,uni067D.fina,U+067D,ٽ,final,خانواده ب
+040_U067F_teheh_isolated_ٿ.svg,uni067F,U+067F,ٿ,isolated,خانواده ب
+041_U067F_teheh_initial_ٿ.svg,uni067F.init,U+067F,ٿ,initial,خانواده ب
+042_U067F_teheh_medial_ٿ.svg,uni067F.medi,U+067F,ٿ,medial,خانواده ب
+043_U067F_teheh_final_ٿ.svg,uni067F.fina,U+067F,ٿ,final,خانواده ب
+044_U067C_teh-with-ring_isolated_ټ.svg,uni067C,U+067C,ټ,isolated,خانواده ب
+045_U067C_teh-with-ring_initial_ټ.svg,uni067C.init,U+067C,ټ,initial,خانواده ب
+046_U067C_teh-with-ring_medial_ټ.svg,uni067C.medi,U+067C,ټ,medial,خانواده ب
+047_U067C_teh-with-ring_final_ټ.svg,uni067C.fina,U+067C,ټ,final,خانواده ب
+048_U0679_tteh_isolated_ٹ.svg,uni0679,U+0679,ٹ,isolated,خانواده ب
+049_U0679_tteh_initial_ٹ.svg,uni0679.init,U+0679,ٹ,initial,خانواده ب
+050_U0679_tteh_medial_ٹ.svg,uni0679.medi,U+0679,ٹ,medial,خانواده ب
+051_U0679_tteh_final_ٹ.svg,uni0679.fina,U+0679,ٹ,final,خانواده ب
+052_U062B_theh_isolated_ث.svg,uni062B,U+062B,ث,isolated,خانواده ب
+053_U062B_theh_initial_ث.svg,uni062B.init,U+062B,ث,initial,خانواده ب
+054_U062B_theh_medial_ث.svg,uni062B.medi,U+062B,ث,medial,خانواده ب
+055_U062B_theh_final_ث.svg,uni062B.fina,U+062B,ث,final,خانواده ب
+056_U062C_jeem_isolated_ج.svg,uni062C,U+062C,ج,isolated,خانواده ج
+057_U062C_jeem_initial_ج.svg,uni062C.init,U+062C,ج,initial,خانواده ج
+058_U062C_jeem_medial_ج.svg,uni062C.medi,U+062C,ج,medial,خانواده ج
+059_U062C_jeem_final_ج.svg,uni062C.fina,U+062C,ج,final,خانواده ج
+060_U0684_dyeh_isolated_ڄ.svg,uni0684,U+0684,ڄ,isolated,خانواده ج
+061_U0684_dyeh_initial_ڄ.svg,uni0684.init,U+0684,ڄ,initial,خانواده ج
+062_U0684_dyeh_medial_ڄ.svg,uni0684.medi,U+0684,ڄ,medial,خانواده ج
+063_U0684_dyeh_final_ڄ.svg,uni0684.fina,U+0684,ڄ,final,خانواده ج
+064_U0683_nyeh_isolated_ڃ.svg,uni0683,U+0683,ڃ,isolated,خانواده ج
+065_U0683_nyeh_initial_ڃ.svg,uni0683.init,U+0683,ڃ,initial,خانواده ج
+066_U0683_nyeh_medial_ڃ.svg,uni0683.medi,U+0683,ڃ,medial,خانواده ج
+067_U0683_nyeh_final_ڃ.svg,uni0683.fina,U+0683,ڃ,final,خانواده ج
+068_U0686_che_isolated_چ.svg,uni0686,U+0686,چ,isolated,خانواده ج
+069_U0686_che_initial_چ.svg,uni0686.init,U+0686,چ,initial,خانواده ج
+070_U0686_che_medial_چ.svg,uni0686.medi,U+0686,چ,medial,خانواده ج
+071_U0686_che_final_چ.svg,uni0686.fina,U+0686,چ,final,خانواده ج
+072_U0687_tcheheh_isolated_ڇ.svg,uni0687,U+0687,ڇ,isolated,خانواده ج
+073_U0687_tcheheh_initial_ڇ.svg,uni0687.init,U+0687,ڇ,initial,خانواده ج
+074_U0687_tcheheh_medial_ڇ.svg,uni0687.medi,U+0687,ڇ,medial,خانواده ج
+075_U0687_tcheheh_final_ڇ.svg,uni0687.fina,U+0687,ڇ,final,خانواده ج
+076_U062D_hah_isolated_ح.svg,uni062D,U+062D,ح,isolated,خانواده ج
+077_U062D_hah_initial_ح.svg,uni062D.init,U+062D,ح,initial,خانواده ج
+078_U062D_hah_medial_ح.svg,uni062D.medi,U+062D,ح,medial,خانواده ج
+079_U062D_hah_final_ح.svg,uni062D.fina,U+062D,ح,final,خانواده ج
+080_U062E_khah_isolated_خ.svg,uni062E,U+062E,خ,isolated,خانواده ج
+081_U062E_khah_initial_خ.svg,uni062E.init,U+062E,خ,initial,خانواده ج
+082_U062E_khah_medial_خ.svg,uni062E.medi,U+062E,خ,medial,خانواده ج
+083_U062E_khah_final_خ.svg,uni062E.fina,U+062E,خ,final,خانواده ج
+084_U0681_hah-with-hamza-above_isolated_ځ.svg,uni0681,U+0681,ځ,isolated,خانواده ج
+085_U0681_hah-with-hamza-above_initial_ځ.svg,uni0681.init,U+0681,ځ,initial,خانواده ج
+086_U0681_hah-with-hamza-above_medial_ځ.svg,uni0681.medi,U+0681,ځ,medial,خانواده ج
+087_U0681_hah-with-hamza-above_final_ځ.svg,uni0681.fina,U+0681,ځ,final,خانواده ج
+088_U0685_hah-with-three-dots-above_isolated_څ.svg,uni0685,U+0685,څ,isolated,خانواده ج
+089_U0685_hah-with-three-dots-above_initial_څ.svg,uni0685.init,U+0685,څ,initial,خانواده ج
+090_U0685_hah-with-three-dots-above_medial_څ.svg,uni0685.medi,U+0685,څ,medial,خانواده ج
+091_U0685_hah-with-three-dots-above_final_څ.svg,uni0685.fina,U+0685,څ,final,خانواده ج
+092_U062F_dal_isolated_د.svg,uni062F,U+062F,د,isolated,خانواده د
+093_U062F_dal_final_د.svg,uni062F.fina,U+062F,د,final,خانواده د
+094_U0689_dal-with-ring_isolated_ډ.svg,uni0689,U+0689,ډ,isolated,خانواده د
+095_U0689_dal-with-ring_final_ډ.svg,uni0689.fina,U+0689,ډ,final,خانواده د
+096_U068A_dal-with-dot-below_isolated_ڊ.svg,uni068A,U+068A,ڊ,isolated,خانواده د
+097_U068A_dal-with-dot-below_final_ڊ.svg,uni068A.fina,U+068A,ڊ,final,خانواده د
+098_U068C_dahal_isolated_ڌ.svg,uni068C,U+068C,ڌ,isolated,خانواده د
+099_U068C_dahal_final_ڌ.svg,uni068C.fina,U+068C,ڌ,final,خانواده د
+100_U068D_ddahal_isolated_ڍ.svg,uni068D,U+068D,ڍ,isolated,خانواده د
+101_U068D_ddahal_final_ڍ.svg,uni068D.fina,U+068D,ڍ,final,خانواده د
+102_U068F_dal-with-three-dots-above-downwards_isolated_ڏ.svg,uni068F,U+068F,ڏ,isolated,خانواده د
+103_U068F_dal-with-three-dots-above-downwards_final_ڏ.svg,uni068F.fina,U+068F,ڏ,final,خانواده د
+104_U0688_ddal_isolated_ڈ.svg,uni0688,U+0688,ڈ,isolated,خانواده د
+105_U0688_ddal_final_ڈ.svg,uni0688.fina,U+0688,ڈ,final,خانواده د
+106_U0630_thal_isolated_ذ.svg,uni0630,U+0630,ذ,isolated,خانواده د
+107_U0630_thal_final_ذ.svg,uni0630.fina,U+0630,ذ,final,خانواده د
+108_U0631_reh_isolated_ر.svg,uni0631,U+0631,ر,isolated,خانواده ر
+109_U0631_reh_final_ر.svg,uni0631.fina,U+0631,ر,final,خانواده ر
+110_U0691_rreh_isolated_ڑ.svg,uni0691,U+0691,ڑ,isolated,خانواده ر
+111_U0691_rreh_final_ڑ.svg,uni0691.fina,U+0691,ڑ,final,خانواده ر
+112_U0693_reh-with-ring_isolated_ړ.svg,uni0693,U+0693,ړ,isolated,خانواده ر
+113_U0693_reh-with-ring_final_ړ.svg,uni0693.fina,U+0693,ړ,final,خانواده ر
+114_U0695_reh-with-small-v-below_isolated_ڕ.svg,uni0695,U+0695,ڕ,isolated,خانواده ر
+115_U0695_reh-with-small-v-below_final_ڕ.svg,uni0695.fina,U+0695,ڕ,final,خانواده ر
+116_U0696_reh-with-dot-below-and-dot-above_isolated_ږ.svg,uni0696,U+0696,ږ,isolated,خانواده ر
+117_U0696_reh-with-dot-below-and-dot-above_final_ږ.svg,uni0696.fina,U+0696,ږ,final,خانواده ر
+118_U0632_zain_isolated_ز.svg,uni0632,U+0632,ز,isolated,خانواده ر
+119_U0632_zain_final_ز.svg,uni0632.fina,U+0632,ز,final,خانواده ر
+120_U0699_reh-with-four-dots-above_isolated_ڙ.svg,uni0699,U+0699,ڙ,isolated,خانواده ر
+121_U0699_reh-with-four-dots-above_final_ڙ.svg,uni0699.fina,U+0699,ڙ,final,خانواده ر
+122_U0698_zhe_isolated_ژ.svg,uni0698,U+0698,ژ,isolated,خانواده ر
+123_U0698_zhe_final_ژ.svg,uni0698.fina,U+0698,ژ,final,خانواده ر
+124_U0633_seen_isolated_س.svg,uni0633,U+0633,س,isolated,س ص ط ع
+125_U0633_seen_initial_س.svg,uni0633.init,U+0633,س,initial,س ص ط ع
+126_U0633_seen_medial_س.svg,uni0633.medi,U+0633,س,medial,س ص ط ع
+127_U0633_seen_final_س.svg,uni0633.fina,U+0633,س,final,س ص ط ع
+128_U0634_sheen_isolated_ش.svg,uni0634,U+0634,ش,isolated,س ص ط ع
+129_U0634_sheen_initial_ش.svg,uni0634.init,U+0634,ش,initial,س ص ط ع
+130_U0634_sheen_medial_ش.svg,uni0634.medi,U+0634,ش,medial,س ص ط ع
+131_U0634_sheen_final_ش.svg,uni0634.fina,U+0634,ش,final,س ص ط ع
+132_U069A_seen-with-dot-below-and-dot-above_isolated_ښ.svg,uni069A,U+069A,ښ,isolated,س ص ط ع
+133_U069A_seen-with-dot-below-and-dot-above_initial_ښ.svg,uni069A.init,U+069A,ښ,initial,س ص ط ع
+134_U069A_seen-with-dot-below-and-dot-above_medial_ښ.svg,uni069A.medi,U+069A,ښ,medial,س ص ط ع
+135_U069A_seen-with-dot-below-and-dot-above_final_ښ.svg,uni069A.fina,U+069A,ښ,final,س ص ط ع
+136_U0635_sad_isolated_ص.svg,uni0635,U+0635,ص,isolated,س ص ط ع
+137_U0635_sad_initial_ص.svg,uni0635.init,U+0635,ص,initial,س ص ط ع
+138_U0635_sad_medial_ص.svg,uni0635.medi,U+0635,ص,medial,س ص ط ع
+139_U0635_sad_final_ص.svg,uni0635.fina,U+0635,ص,final,س ص ط ع
+140_U0636_dad_isolated_ض.svg,uni0636,U+0636,ض,isolated,س ص ط ع
+141_U0636_dad_initial_ض.svg,uni0636.init,U+0636,ض,initial,س ص ط ع
+142_U0636_dad_medial_ض.svg,uni0636.medi,U+0636,ض,medial,س ص ط ع
+143_U0636_dad_final_ض.svg,uni0636.fina,U+0636,ض,final,س ص ط ع
+144_U0637_tah_isolated_ط.svg,uni0637,U+0637,ط,isolated,س ص ط ع
+145_U0637_tah_initial_ط.svg,uni0637.init,U+0637,ط,initial,س ص ط ع
+146_U0637_tah_medial_ط.svg,uni0637.medi,U+0637,ط,medial,س ص ط ع
+147_U0637_tah_final_ط.svg,uni0637.fina,U+0637,ط,final,س ص ط ع
+148_U0638_zah_isolated_ظ.svg,uni0638,U+0638,ظ,isolated,س ص ط ع
+149_U0638_zah_initial_ظ.svg,uni0638.init,U+0638,ظ,initial,س ص ط ع
+150_U0638_zah_medial_ظ.svg,uni0638.medi,U+0638,ظ,medial,س ص ط ع
+151_U0638_zah_final_ظ.svg,uni0638.fina,U+0638,ظ,final,س ص ط ع
+152_U0639_ain_isolated_ع.svg,uni0639,U+0639,ع,isolated,س ص ط ع
+153_U0639_ain_initial_ع.svg,uni0639.init,U+0639,ع,initial,س ص ط ع
+154_U0639_ain_medial_ع.svg,uni0639.medi,U+0639,ع,medial,س ص ط ع
+155_U0639_ain_final_ع.svg,uni0639.fina,U+0639,ع,final,س ص ط ع
+156_U063A_ghain_isolated_غ.svg,uni063A,U+063A,غ,isolated,س ص ط ع
+157_U063A_ghain_initial_غ.svg,uni063A.init,U+063A,غ,initial,س ص ط ع
+158_U063A_ghain_medial_غ.svg,uni063A.medi,U+063A,غ,medial,س ص ط ع
+159_U063A_ghain_final_غ.svg,uni063A.fina,U+063A,غ,final,س ص ط ع
+160_U0641_feh_isolated_ف.svg,uni0641,U+0641,ف,isolated,ف و ق
+161_U0641_feh_initial_ف.svg,uni0641.init,U+0641,ف,initial,ف و ق
+162_U0641_feh_medial_ف.svg,uni0641.medi,U+0641,ف,medial,ف و ق
+163_U0641_feh_final_ف.svg,uni0641.fina,U+0641,ف,final,ف و ق
+164_U06A4_veh_isolated_ڤ.svg,uni06A4,U+06A4,ڤ,isolated,ف و ق
+165_U06A4_veh_initial_ڤ.svg,uni06A4.init,U+06A4,ڤ,initial,ف و ق
+166_U06A4_veh_medial_ڤ.svg,uni06A4.medi,U+06A4,ڤ,medial,ف و ق
+167_U06A4_veh_final_ڤ.svg,uni06A4.fina,U+06A4,ڤ,final,ف و ق
+168_U06A6_peheh_isolated_ڦ.svg,uni06A6,U+06A6,ڦ,isolated,ف و ق
+169_U06A6_peheh_initial_ڦ.svg,uni06A6.init,U+06A6,ڦ,initial,ف و ق
+170_U06A6_peheh_medial_ڦ.svg,uni06A6.medi,U+06A6,ڦ,medial,ف و ق
+171_U06A6_peheh_final_ڦ.svg,uni06A6.fina,U+06A6,ڦ,final,ف و ق
+172_U0642_qaf_isolated_ق.svg,uni0642,U+0642,ق,isolated,ف و ق
+173_U0642_qaf_initial_ق.svg,uni0642.init,U+0642,ق,initial,ف و ق
+174_U0642_qaf_medial_ق.svg,uni0642.medi,U+0642,ق,medial,ف و ق
+175_U0642_qaf_final_ق.svg,uni0642.fina,U+0642,ق,final,ف و ق
+176_U06A9_kaf_isolated_ک.svg,uni06A9,U+06A9,ک,isolated,ک و گ
+177_U06A9_kaf_initial_ک.svg,uni06A9.init,U+06A9,ک,initial,ک و گ
+178_U06A9_kaf_medial_ک.svg,uni06A9.medi,U+06A9,ک,medial,ک و گ
+179_U06A9_kaf_final_ک.svg,uni06A9.fina,U+06A9,ک,final,ک و گ
+180_U0643_kaf-arabic_isolated_ك.svg,uni0643,U+0643,ك,isolated,ک و گ
+181_U0643_kaf-arabic_initial_ك.svg,uni0643.init,U+0643,ك,initial,ک و گ
+182_U0643_kaf-arabic_medial_ك.svg,uni0643.medi,U+0643,ك,medial,ک و گ
+183_U0643_kaf-arabic_final_ك.svg,uni0643.fina,U+0643,ك,final,ک و گ
+184_U06AA_swash-kaf_isolated_ڪ.svg,uni06AA,U+06AA,ڪ,isolated,ک و گ
+185_U06AA_swash-kaf_initial_ڪ.svg,uni06AA.init,U+06AA,ڪ,initial,ک و گ
+186_U06AA_swash-kaf_medial_ڪ.svg,uni06AA.medi,U+06AA,ڪ,medial,ک و گ
+187_U06AA_swash-kaf_final_ڪ.svg,uni06AA.fina,U+06AA,ڪ,final,ک و گ
+188_U06AB_kaf-with-ring_isolated_ګ.svg,uni06AB,U+06AB,ګ,isolated,ک و گ
+189_U06AB_kaf-with-ring_initial_ګ.svg,uni06AB.init,U+06AB,ګ,initial,ک و گ
+190_U06AB_kaf-with-ring_medial_ګ.svg,uni06AB.medi,U+06AB,ګ,medial,ک و گ
+191_U06AB_kaf-with-ring_final_ګ.svg,uni06AB.fina,U+06AB,ګ,final,ک و گ
+192_U06AF_gaf_isolated_گ.svg,uni06AF,U+06AF,گ,isolated,ک و گ
+193_U06AF_gaf_initial_گ.svg,uni06AF.init,U+06AF,گ,initial,ک و گ
+194_U06AF_gaf_medial_گ.svg,uni06AF.medi,U+06AF,گ,medial,ک و گ
+195_U06AF_gaf_final_گ.svg,uni06AF.fina,U+06AF,گ,final,ک و گ
+196_U06B3_gueh_isolated_ڳ.svg,uni06B3,U+06B3,ڳ,isolated,ک و گ
+197_U06B3_gueh_initial_ڳ.svg,uni06B3.init,U+06B3,ڳ,initial,ک و گ
+198_U06B3_gueh_medial_ڳ.svg,uni06B3.medi,U+06B3,ڳ,medial,ک و گ
+199_U06B3_gueh_final_ڳ.svg,uni06B3.fina,U+06B3,ڳ,final,ک و گ
+200_U06B1_ngoeh_isolated_ڱ.svg,uni06B1,U+06B1,ڱ,isolated,ک و گ
+201_U06B1_ngoeh_initial_ڱ.svg,uni06B1.init,U+06B1,ڱ,initial,ک و گ
+202_U06B1_ngoeh_medial_ڱ.svg,uni06B1.medi,U+06B1,ڱ,medial,ک و گ
+203_U06B1_ngoeh_final_ڱ.svg,uni06B1.fina,U+06B1,ڱ,final,ک و گ
+204_U06AD_ng_isolated_ڭ.svg,uni06AD,U+06AD,ڭ,isolated,ک و گ
+205_U06AD_ng_initial_ڭ.svg,uni06AD.init,U+06AD,ڭ,initial,ک و گ
+206_U06AD_ng_medial_ڭ.svg,uni06AD.medi,U+06AD,ڭ,medial,ک و گ
+207_U06AD_ng_final_ڭ.svg,uni06AD.fina,U+06AD,ڭ,final,ک و گ
+208_U0644_lam_isolated_ل.svg,uni0644,U+0644,ل,isolated,ل م ن
+209_U0644_lam_initial_ل.svg,uni0644.init,U+0644,ل,initial,ل م ن
+210_U0644_lam_medial_ل.svg,uni0644.medi,U+0644,ل,medial,ل م ن
+211_U0644_lam_final_ل.svg,uni0644.fina,U+0644,ل,final,ل م ن
+212_U06B5_lam-with-small-v_isolated_ڵ.svg,uni06B5,U+06B5,ڵ,isolated,ل م ن
+213_U06B5_lam-with-small-v_initial_ڵ.svg,uni06B5.init,U+06B5,ڵ,initial,ل م ن
+214_U06B5_lam-with-small-v_medial_ڵ.svg,uni06B5.medi,U+06B5,ڵ,medial,ل م ن
+215_U06B5_lam-with-small-v_final_ڵ.svg,uni06B5.fina,U+06B5,ڵ,final,ل م ن
+216_U0645_meem_isolated_م.svg,uni0645,U+0645,م,isolated,ل م ن
+217_U0645_meem_initial_م.svg,uni0645.init,U+0645,م,initial,ل م ن
+218_U0645_meem_medial_م.svg,uni0645.medi,U+0645,م,medial,ل م ن
+219_U0645_meem_final_م.svg,uni0645.fina,U+0645,م,final,ل م ن
+220_U0646_noon_isolated_ن.svg,uni0646,U+0646,ن,isolated,ل م ن
+221_U0646_noon_initial_ن.svg,uni0646.init,U+0646,ن,initial,ل م ن
+222_U0646_noon_medial_ن.svg,uni0646.medi,U+0646,ن,medial,ل م ن
+223_U0646_noon_final_ن.svg,uni0646.fina,U+0646,ن,final,ل م ن
+224_U06BA_noon-ghunna_isolated_ں.svg,uni06BA,U+06BA,ں,isolated,ل م ن
+225_U06BA_noon-ghunna_initial_ں.svg,uni06BA.init,U+06BA,ں,initial,ل م ن
+226_U06BA_noon-ghunna_medial_ں.svg,uni06BA.medi,U+06BA,ں,medial,ل م ن
+227_U06BA_noon-ghunna_final_ں.svg,uni06BA.fina,U+06BA,ں,final,ل م ن
+228_U06BB_rnoon_isolated_ڻ.svg,uni06BB,U+06BB,ڻ,isolated,ل م ن
+229_U06BB_rnoon_initial_ڻ.svg,uni06BB.init,U+06BB,ڻ,initial,ل م ن
+230_U06BB_rnoon_medial_ڻ.svg,uni06BB.medi,U+06BB,ڻ,medial,ل م ن
+231_U06BB_rnoon_final_ڻ.svg,uni06BB.fina,U+06BB,ڻ,final,ل م ن
+232_U06BC_noon-with-ring_isolated_ڼ.svg,uni06BC,U+06BC,ڼ,isolated,ل م ن
+233_U06BC_noon-with-ring_initial_ڼ.svg,uni06BC.init,U+06BC,ڼ,initial,ل م ن
+234_U06BC_noon-with-ring_medial_ڼ.svg,uni06BC.medi,U+06BC,ڼ,medial,ل م ن
+235_U06BC_noon-with-ring_final_ڼ.svg,uni06BC.fina,U+06BC,ڼ,final,ل م ن
+236_U0648_waw_isolated_و.svg,uni0648,U+0648,و,isolated,خانواده و
+237_U0648_waw_final_و.svg,uni0648.fina,U+0648,و,final,خانواده و
+238_U0624_waw-with-hamza-above_isolated_ؤ.svg,uni0624,U+0624,ؤ,isolated,خانواده و
+239_U0624_waw-with-hamza-above_final_ؤ.svg,uni0624.fina,U+0624,ؤ,final,خانواده و
+240_U06C6_oe_isolated_ۆ.svg,uni06C6,U+06C6,ۆ,isolated,خانواده و
+241_U06C6_oe_final_ۆ.svg,uni06C6.fina,U+06C6,ۆ,final,خانواده و
+242_U06C7_u_isolated_ۇ.svg,uni06C7,U+06C7,ۇ,isolated,خانواده و
+243_U06C7_u_final_ۇ.svg,uni06C7.fina,U+06C7,ۇ,final,خانواده و
+244_U06C8_yu_isolated_ۈ.svg,uni06C8,U+06C8,ۈ,isolated,خانواده و
+245_U06C8_yu_final_ۈ.svg,uni06C8.fina,U+06C8,ۈ,final,خانواده و
+246_U06CB_ve_isolated_ۋ.svg,uni06CB,U+06CB,ۋ,isolated,خانواده و
+247_U06CB_ve_final_ۋ.svg,uni06CB.fina,U+06CB,ۋ,final,خانواده و
+248_U06CF_waw-with-dot-above_isolated_ۏ.svg,uni06CF,U+06CF,ۏ,isolated,خانواده و
+249_U06CF_waw-with-dot-above_final_ۏ.svg,uni06CF.fina,U+06CF,ۏ,final,خانواده و
+250_U0647_heh_isolated_ه.svg,uni0647,U+0647,ه,isolated,خانواده ه
+251_U0647_heh_initial_ه.svg,uni0647.init,U+0647,ه,initial,خانواده ه
+252_U0647_heh_medial_ه.svg,uni0647.medi,U+0647,ه,medial,خانواده ه
+253_U0647_heh_final_ه.svg,uni0647.fina,U+0647,ه,final,خانواده ه
+254_U06BE_heh-doachashmee_isolated_ھ.svg,uni06BE,U+06BE,ھ,isolated,خانواده ه
+255_U06BE_heh-doachashmee_initial_ھ.svg,uni06BE.init,U+06BE,ھ,initial,خانواده ه
+256_U06BE_heh-doachashmee_medial_ھ.svg,uni06BE.medi,U+06BE,ھ,medial,خانواده ه
+257_U06BE_heh-doachashmee_final_ھ.svg,uni06BE.fina,U+06BE,ھ,final,خانواده ه
+258_U06C1_heh-goal_isolated_ہ.svg,uni06C1,U+06C1,ہ,isolated,خانواده ه
+259_U06C1_heh-goal_initial_ہ.svg,uni06C1.init,U+06C1,ہ,initial,خانواده ه
+260_U06C1_heh-goal_medial_ہ.svg,uni06C1.medi,U+06C1,ہ,medial,خانواده ه
+261_U06C1_heh-goal_final_ہ.svg,uni06C1.fina,U+06C1,ہ,final,خانواده ه
+262_U06C2_heh-goal-with-hamza-above_isolated_ۂ.svg,uni06C2,U+06C2,ۂ,isolated,خانواده ه
+263_U06C2_heh-goal-with-hamza-above_final_ۂ.svg,uni06C2.fina,U+06C2,ۂ,final,خانواده ه
+264_U06C3_teh-marbuta-goal_isolated_ۃ.svg,uni06C3,U+06C3,ۃ,isolated,خانواده ه
+265_U06C3_teh-marbuta-goal_final_ۃ.svg,uni06C3.fina,U+06C3,ۃ,final,خانواده ه
+266_U0629_teh-marbuta_isolated_ة.svg,uni0629,U+0629,ة,isolated,خانواده ه
+267_U0629_teh-marbuta_final_ة.svg,uni0629.fina,U+0629,ة,final,خانواده ه
+268_U06D5_ae_isolated_ە.svg,uni06D5,U+06D5,ە,isolated,خانواده ه
+269_U06D5_ae_final_ە.svg,uni06D5.fina,U+06D5,ە,final,خانواده ه
+270_U06C0_heh-with-yeh-above_isolated_ۀ.svg,uni06C0,U+06C0,ۀ,isolated,خانواده ه
+271_U06C0_heh-with-yeh-above_final_ۀ.svg,uni06C0.fina,U+06C0,ۀ,final,خانواده ه
+272_U06CC_ye_isolated_ی.svg,uni06CC,U+06CC,ی,isolated,خانواده ی
+273_U06CC_ye_initial_ی.svg,uni06CC.init,U+06CC,ی,initial,خانواده ی
+274_U06CC_ye_medial_ی.svg,uni06CC.medi,U+06CC,ی,medial,خانواده ی
+275_U06CC_ye_final_ی.svg,uni06CC.fina,U+06CC,ی,final,خانواده ی
+276_U064A_yeh-arabic_isolated_ي.svg,uni064A,U+064A,ي,isolated,خانواده ی
+277_U064A_yeh-arabic_initial_ي.svg,uni064A.init,U+064A,ي,initial,خانواده ی
+278_U064A_yeh-arabic_medial_ي.svg,uni064A.medi,U+064A,ي,medial,خانواده ی
+279_U064A_yeh-arabic_final_ي.svg,uni064A.fina,U+064A,ي,final,خانواده ی
+280_U0649_alef-maksura_isolated_ى.svg,uni0649,U+0649,ى,isolated,خانواده ی
+281_U0649_alef-maksura_initial_ى.svg,uni0649.init,U+0649,ى,initial,خانواده ی
+282_U0649_alef-maksura_medial_ى.svg,uni0649.medi,U+0649,ى,medial,خانواده ی
+283_U0649_alef-maksura_final_ى.svg,uni0649.fina,U+0649,ى,final,خانواده ی
+284_U0626_yeh-with-hamza-above_isolated_ئ.svg,uni0626,U+0626,ئ,isolated,خانواده ی
+285_U0626_yeh-with-hamza-above_initial_ئ.svg,uni0626.init,U+0626,ئ,initial,خانواده ی
+286_U0626_yeh-with-hamza-above_medial_ئ.svg,uni0626.medi,U+0626,ئ,medial,خانواده ی
+287_U0626_yeh-with-hamza-above_final_ئ.svg,uni0626.fina,U+0626,ئ,final,خانواده ی
+288_U06CE_yeh-with-small-v_isolated_ێ.svg,uni06CE,U+06CE,ێ,isolated,خانواده ی
+289_U06CE_yeh-with-small-v_initial_ێ.svg,uni06CE.init,U+06CE,ێ,initial,خانواده ی
+290_U06CE_yeh-with-small-v_medial_ێ.svg,uni06CE.medi,U+06CE,ێ,medial,خانواده ی
+291_U06CE_yeh-with-small-v_final_ێ.svg,uni06CE.fina,U+06CE,ێ,final,خانواده ی
+292_U06D0_e_isolated_ې.svg,uni06D0,U+06D0,ې,isolated,خانواده ی
+293_U06D0_e_initial_ې.svg,uni06D0.init,U+06D0,ې,initial,خانواده ی
+294_U06D0_e_medial_ې.svg,uni06D0.medi,U+06D0,ې,medial,خانواده ی
+295_U06D0_e_final_ې.svg,uni06D0.fina,U+06D0,ې,final,خانواده ی
+296_U06CD_yeh-with-tail_isolated_ۍ.svg,uni06CD,U+06CD,ۍ,isolated,خانواده ی
+297_U06CD_yeh-with-tail_final_ۍ.svg,uni06CD.fina,U+06CD,ۍ,final,خانواده ی
+298_U06D2_yeh-barree_isolated_ے.svg,uni06D2,U+06D2,ے,isolated,خانواده ی
+299_U06D2_yeh-barree_final_ے.svg,uni06D2.fina,U+06D2,ے,final,خانواده ی
+300_U06D3_yeh-barree-with-hamza-above_isolated_ۓ.svg,uni06D3,U+06D3,ۓ,isolated,خانواده ی
+301_U06D3_yeh-barree-with-hamza-above_final_ۓ.svg,uni06D3.fina,U+06D3,ۓ,final,خانواده ی
+302_U0644-U0627_lam-alef_isolated_لا.svg,uni0644_uni0627,U+0644 U+0627,لا,isolated,لیگچرها
+303_U0644-U0627_lam-alef_final_لا.svg,uni0644_uni0627.fina,U+0644 U+0627,لا,final,لیگچرها
+304_U0644-U0623_lam-alef-with-hamza-above_isolated_لأ.svg,uni0644_uni0623,U+0644 U+0623,لأ,isolated,لیگچرها
+305_U0644-U0623_lam-alef-with-hamza-above_final_لأ.svg,uni0644_uni0623.fina,U+0644 U+0623,لأ,final,لیگچرها
+306_U0644-U0625_lam-alef-with-hamza-below_isolated_لإ.svg,uni0644_uni0625,U+0644 U+0625,لإ,isolated,لیگچرها
+307_U0644-U0625_lam-alef-with-hamza-below_final_لإ.svg,uni0644_uni0625.fina,U+0644 U+0625,لإ,final,لیگچرها
+308_U0644-U0622_lam-alef-with-madda-above_isolated_لآ.svg,uni0644_uni0622,U+0644 U+0622,لآ,isolated,لیگچرها
+309_U0644-U0622_lam-alef-with-madda-above_final_لآ.svg,uni0644_uni0622.fina,U+0644 U+0622,لآ,final,لیگچرها
+310_U0644-U0644-U0647_lam-lam-heh_isolated_لله.svg,uni0644_uni0644_uni0647,U+0644 U+0644 U+0647,لله,isolated,لیگچرها
+311_UFDF2_allah_isolated_الله.svg,uniFDF2,U+FDF2,الله,isolated,لیگچرها
+312_U06F0_persian-digit-zero_۰.svg,uni06F0,U+06F0,۰,,اعداد
+313_U06F1_persian-digit-one_۱.svg,uni06F1,U+06F1,۱,,اعداد
+314_U06F2_persian-digit-two_۲.svg,uni06F2,U+06F2,۲,,اعداد
+315_U06F3_persian-digit-three_۳.svg,uni06F3,U+06F3,۳,,اعداد
+316_U06F4_persian-digit-four_۴.svg,uni06F4,U+06F4,۴,,اعداد
+317_U06F5_persian-digit-five_۵.svg,uni06F5,U+06F5,۵,,اعداد
+318_U06F6_persian-digit-six_۶.svg,uni06F6,U+06F6,۶,,اعداد
+319_U06F7_persian-digit-seven_۷.svg,uni06F7,U+06F7,۷,,اعداد
+320_U06F8_persian-digit-eight_۸.svg,uni06F8,U+06F8,۸,,اعداد
+321_U06F9_persian-digit-nine_۹.svg,uni06F9,U+06F9,۹,,اعداد
+322_U0664_arabic-digit-four_٤.svg,uni0664,U+0664,٤,,اعداد
+323_U0665_arabic-digit-five_٥.svg,uni0665,U+0665,٥,,اعداد
+324_U0666_arabic-digit-six_٦.svg,uni0666,U+0666,٦,,اعداد
+325_U064B_fathatan_ـً.svg,uni064B,U+064B,ـً,,اعراب و علائم ترکیبی
+326_U064C_dammatan_ـٌ.svg,uni064C,U+064C,ـٌ,,اعراب و علائم ترکیبی
+327_U064D_kasratan_ـٍ.svg,uni064D,U+064D,ـٍ,,اعراب و علائم ترکیبی
+328_U064E_fatha_ـَ.svg,uni064E,U+064E,ـَ,,اعراب و علائم ترکیبی
+329_U064F_damma_ـُ.svg,uni064F,U+064F,ـُ,,اعراب و علائم ترکیبی
+330_U0650_kasra_ـِ.svg,uni0650,U+0650,ـِ,,اعراب و علائم ترکیبی
+331_U0651_shadda_ـّ.svg,uni0651,U+0651,ـّ,,اعراب و علائم ترکیبی
+332_U0652_sukun_ـْ.svg,uni0652,U+0652,ـْ,,اعراب و علائم ترکیبی
+333_U0653_maddah-above_ـٓ.svg,uni0653,U+0653,ـٓ,,اعراب و علائم ترکیبی
+334_U0654_hamza-above_ـٔ.svg,uni0654,U+0654,ـٔ,,اعراب و علائم ترکیبی
+335_U0655_hamza-below_ـٕ.svg,uni0655,U+0655,ـٕ,,اعراب و علائم ترکیبی
+336_U0656_subscript-alef_ـٖ.svg,uni0656,U+0656,ـٖ,,اعراب و علائم ترکیبی
+337_U0657_inverted-damma_ـٗ.svg,uni0657,U+0657,ـٗ,,اعراب و علائم ترکیبی
+338_U0658_mark-noon-ghunna_ـ٘.svg,uni0658,U+0658,ـ٘,,اعراب و علائم ترکیبی
+339_U0659_zwarakay_ـٙ.svg,uni0659,U+0659,ـٙ,,اعراب و علائم ترکیبی
+340_U065A_vowel-sign-small-v-above_ـٚ.svg,uni065A,U+065A,ـٚ,,اعراب و علائم ترکیبی
+341_U065B_vowel-sign-inverted-small-v-above_ـٛ.svg,uni065B,U+065B,ـٛ,,اعراب و علائم ترکیبی
+342_U065C_vowel-sign-dot-below_ـٜ.svg,uni065C,U+065C,ـٜ,,اعراب و علائم ترکیبی
+343_U0670_superscript-alef_ـٰ.svg,uni0670,U+0670,ـٰ,,اعراب و علائم ترکیبی
+344_U0618_small-fatha_ـؘ.svg,uni0618,U+0618,ـؘ,,اعراب و علائم ترکیبی
+345_U0619_small-damma_ـؙ.svg,uni0619,U+0619,ـؙ,,اعراب و علائم ترکیبی
+346_U061A_small-kasra_ـؚ.svg,uni061A,U+061A,ـؚ,,اعراب و علائم ترکیبی
+347_U002E_full-stop.svg,uni002E,U+002E,,,نشانه گذاری و نمادها
+348_U060C_comma.svg,uni060C,U+060C,,,نشانه گذاری و نمادها
+349_U061B_semicolon.svg,uni061B,U+061B,,,نشانه گذاری و نمادها
+350_U003A_colon.svg,uni003A,U+003A,,,نشانه گذاری و نمادها
+351_U061F_question-mark.svg,uni061F,U+061F,,,نشانه گذاری و نمادها
+352_U0021_exclamation-mark.svg,uni0021,U+0021,,,نشانه گذاری و نمادها
+353_U00AB_left-pointing-double-angle-quotation-mark.svg,uni00AB,U+00AB,,,نشانه گذاری و نمادها
+354_U00BB_right-pointing-double-angle-quotation-mark.svg,uni00BB,U+00BB,,,نشانه گذاری و نمادها
+355_U0028_left-parenthesis.svg,uni0028,U+0028,,,نشانه گذاری و نمادها
+356_U0029_right-parenthesis.svg,uni0029,U+0029,,,نشانه گذاری و نمادها
+357_U066A_percent-sign.svg,uni066A,U+066A,,,نشانه گذاری و نمادها
+358_U002F_solidus.svg,uni002F,U+002F,,,نشانه گذاری و نمادها
+359_U0640_tatweel_ـ.svg,uni0640,U+0640,ـ,,نشانه گذاری و نمادها
+360_U066C_thousands-separator.svg,uni066C,U+066C,,,نشانه گذاری و نمادها
+361_U066B_decimal-separator.svg,uni066B,U+066B,,,نشانه گذاری و نمادها
+362_U2026_horizontal-ellipsis.svg,uni2026,U+2026,,,نشانه گذاری و نمادها
+363_U002A_asterisk.svg,uni002A,U+002A,,,نشانه گذاری و نمادها
+364_U003D_equals-sign.svg,uni003D,U+003D,,,نشانه گذاری و نمادها
+365_U002B_plus-sign.svg,uni002B,U+002B,,,نشانه گذاری و نمادها
+366_U002D_hyphen-minus.svg,uni002D,U+002D,,,نشانه گذاری و نمادها
+367_U06FD_sign-sindhi-ampersand.svg,uni06FD,U+06FD,,,نشانه گذاری و نمادها
+368_U06FE_sign-sindhi-postposition-men.svg,uni06FE,U+06FE,,,نشانه گذاری و نمادها
+369_U005B_left-square-bracket.svg,uni005B,U+005B,,,نشانه گذاری و نمادها
+370_U005D_right-square-bracket.svg,uni005D,U+005D,,,نشانه گذاری و نمادها
+371_U007B_left-curly-bracket.svg,uni007B,U+007B,,,نشانه گذاری و نمادها
+372_U007D_right-curly-bracket.svg,uni007D,U+007D,,,نشانه گذاری و نمادها
+373_U003C_less-than-sign.svg,uni003C,U+003C,,,نشانه گذاری و نمادها
+374_U003E_greater-than-sign.svg,uni003E,U+003E,,,نشانه گذاری و نمادها
+375_U0025_percent-sign.svg,uni0025,U+0025,,,نشانه گذاری و نمادها
+376_U00F7_division-sign.svg,uni00F7,U+00F7,,,نشانه گذاری و نمادها
+377_U00D7_multiplication-sign.svg,uni00D7,U+00D7,,,نشانه گذاری و نمادها
+378_U0023_number-sign.svg,uni0023,U+0023,,,نشانه گذاری و نمادها
+379_U0040_commercial-at.svg,uni0040,U+0040,,,نشانه گذاری و نمادها
+380_U0026_ampersand.svg,uni0026,U+0026,,,نشانه گذاری و نمادها
+381_U005F_low-line.svg,uni005F,U+005F,,,نشانه گذاری و نمادها
+382_U005C_reverse-solidus.svg,uni005C,U+005C,,,نشانه گذاری و نمادها
+383_U007C_vertical-line.svg,uni007C,U+007C,,,نشانه گذاری و نمادها
+384_U005E_circumflex-accent.svg,uni005E,U+005E,,,نشانه گذاری و نمادها
+385_U007E_tilde.svg,uni007E,U+007E,,,نشانه گذاری و نمادها
+386_U2018_left-single-quotation-mark.svg,uni2018,U+2018,,,نشانه گذاری و نمادها
+387_U201D_right-double-quotation-mark.svg,uni201D,U+201D,,,نشانه گذاری و نمادها
+388_U2019_right-single-quotation-mark.svg,uni2019,U+2019,,,نشانه گذاری و نمادها
+389_U201C_left-double-quotation-mark.svg,uni201C,U+201C,,,نشانه گذاری و نمادها
+390_U06D4_full-stop.svg,uni06D4,U+06D4,,,نشانه گذاری و نمادها
+391_notdef.svg,.notdef,,,,

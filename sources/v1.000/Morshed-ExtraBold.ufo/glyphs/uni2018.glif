@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni2018" format="2">
+  <advance width="257"/>
+  <unicode hex="2018"/>
+  <outline>
+    <contour>
+      <point x="40" y="371" type="line"/>
+      <point x="40" y="425" type="line"/>
+      <point x="77" y="518" type="line"/>
+      <point x="145" y="597" type="line"/>
+      <point x="182" y="568" type="line"/>
+      <point x="149" y="513" type="line"/>
+      <point x="139" y="441" type="line"/>
+      <point x="168" y="441" type="line"/>
+      <point x="217" y="391" type="line"/>
+      <point x="217" y="322" type="line"/>
+      <point x="161" y="275" type="line"/>
+      <point x="99" y="275" type="line"/>
+      <point x="49" y="326" type="line"/>
+    </contour>
+  </outline>
+</glyph>

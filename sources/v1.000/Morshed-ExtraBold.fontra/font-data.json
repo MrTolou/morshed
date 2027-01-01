@@ -1,0 +1,33 @@
+{
+"unitsPerEm": 1000,
+"fontInfo": {
+"familyName": "Morshed",
+"versionMajor": 1,
+"versionMinor": 0,
+"copyright": "Copyright (c) 2026 the Morshed font author.",
+"description": "Morshed ExtraBold - a Persian display typeface for headlines and posters. First official release."
+},
+"sources": {
+"default": {
+"name": "ExtraBold",
+"lineMetricsHorizontalLayout": {
+"baseline": {
+"value": 0
+},
+"ascender": {
+"value": 1150
+},
+"descender": {
+"value": -560
+},
+"capHeight": {
+"value": 610
+},
+"xHeight": {
+"value": 459
+}
+},
+"italicAngle": 0
+}
+}
+}

@@ -1,0 +1,63 @@
+{
+"name": ".notdef",
+"sources": [
+{
+"name": "",
+"layerName": "default",
+"locationBase": "default"
+}
+],
+"layers": {
+"default": {
+"glyph": {
+"path": {
+"contours": [
+{
+"points": [
+{
+"x": 57,
+"y": 0
+},
+{
+"x": 57,
+"y": 610
+},
+{
+"x": 470,
+"y": 610
+},
+{
+"x": 470,
+"y": 0
+}
+],
+"isClosed": true
+},
+{
+"points": [
+{
+"x": 164,
+"y": 97
+},
+{
+"x": 363,
+"y": 97
+},
+{
+"x": 363,
+"y": 513
+},
+{
+"x": 164,
+"y": 513
+}
+],
+"isClosed": true
+}
+]
+},
+"xAdvance": 527
+}
+}
+}
+}
